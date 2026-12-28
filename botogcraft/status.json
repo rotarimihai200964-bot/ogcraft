@@ -1,12 +1,12 @@
 {
   "minecraft": {
     "ip": "mc.ogcraft-rpg.com",
-    "online": true,
+    "online": false,
     "players": 0,
-    "maxPlayers": 100,
-    "version": "1.21.11",
+    "maxPlayers": null,
+    "version": null,
     "motd": null,
-    "checkedAt": "2026-12-28T02:24:04.661Z"
+    "checkedAt": "2026-12-28T10:03:34.046Z"
   },
   "discord": {
     "online": null,
